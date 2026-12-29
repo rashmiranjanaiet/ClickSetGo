@@ -1,0 +1,148 @@
+{
+  "description": "Selected REA evidence metadata for the public demo. Source code and the full accessibility snapshots are excluded.",
+  "runtime": [
+    {
+      "id": "ev_2858a98e97f864a74db5e747d4c1910a5a8e35aed6809f1b7425dc229ea9f976",
+      "provider": "rea-playwright-browser-scenario",
+      "authority": "controlled-replay",
+      "start": "https://www.clicksetgo.app/demo",
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed"
+        },
+        {
+          "step_id": "demo",
+          "action": "wait_for",
+          "status": "completed"
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed"
+        }
+      ],
+      "observed_accessibility_sha256": "ba924dd97e7916af7d26a56e3041a31f760eb3b830484cdfacd5f2f27e3565c6",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "id": "ev_7c21f09486e86a2eb6d2065c819eada84509d00c3703a9b4f0900a11e1e14697",
+      "provider": "rea-playwright-browser-scenario",
+      "authority": "controlled-replay",
+      "start": "https://www.clicksetgo.app/demo",
+      "steps": [
+        {
+          "step_id": "scenario_start",
+          "action": "goto_start",
+          "status": "completed"
+        },
+        {
+          "step_id": "demo",
+          "action": "wait_for",
+          "status": "completed"
+        },
+        {
+          "step_id": "settle",
+          "action": "wait_for_timeout",
+          "status": "completed"
+        },
+        {
+          "step_id": "expand",
+          "action": "click",
+          "status": "completed"
+        },
+        {
+          "step_id": "company",
+          "action": "wait_for",
+          "status": "completed"
+        }
+      ],
+      "observed_accessibility_sha256": "1f56f3429851f542806542d89918f28c8aab89c69afe930221cf25180b340158",
+      "browser": {
+        "mode": "launch",
+        "process_ownership": "provider-owned",
+        "cleanup": "terminated-owned-process",
+        "product": "Chromium",
+        "version": "159.0.8154.113"
+      }
+    }
+  ],
+  "static": {
+    "id": "ev_3febd8b2e75b6ca4e66325a37ba72bdc8fd016bca2b8f7f192ca456167fbeb0c",
+    "summary_id": "ev_7d437b42718984516390eccaebed111f96ad40f017562a362a51e015588a3c6d",
+    "inventory_sha256": "fc8c04bbe505ea6e948b25a5c5597d8f1e414fb9768d282cb529785fb4e413dc",
+    "coverage": {
+      "status": "partial",
+      "truncated": false,
+      "omitted_count": null,
+      "limits": []
+    },
+    "counts": {
+      "relevant_files": 5,
+      "nested_asar_containers": 0,
+      "text_bytes_read": 82686,
+      "invalid_utf8_files": 0,
+      "parsed_javascript_files": 3,
+      "skipped_javascript_files": 0,
+      "visited_ast_nodes": 17255,
+      "findings": 116,
+      "modules": 21,
+      "parse_failures": 0
+    },
+    "sources": [
+      "1121-637d80f6b81c25f6.js",
+      "page-4c3f0ce0155c8e51.js",
+      "page-ef629a5c6164924f.js"
+    ],
+    "limitations": [
+      "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+      "Caller-selected source analysis leaves 2 inventoried files outside analysis scope. Inventory identity covers the complete artifact; relationships through unselected sources remain unknown.",
+      "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+      "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+      "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+      "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+      "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+      "Graph coverage is incomplete; unavailable facts remain explicit and must not be read as absence.",
+      "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+      "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+      "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+      "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+      "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+      "Static imports, entrypoints, workers, endpoints, and storage relationships do not prove runtime execution.",
+      "Static paths and relationships may remain unresolved when expressions are dynamic or obfuscated.",
+      "The semantic graph contains static syntax observations and conservative relationship candidates; it does not claim runtime execution.",
+      "Timer extraction covers global or node:timers scheduling and exact local-handle cancellation.",
+      "Webpack/Rspack factories were recovered from AST literals; REA did not invoke push handlers or bundle bootstrap code."
+    ]
+  },
+  "local": {
+    "tool": "rea-main/src/domain/webBundleAnalyzer.ts#analyzeCapturedWebScript",
+    "file": "1121-637d80f6b81c25f6.js",
+    "sha256": "1153707128c3e5418bfaa7de67dab6df5cf5f2ec3407c3a5165dfb14b2151b36",
+    "parsedNodes": 15392,
+    "staticFetchLocations": [
+      {
+        "operation": "initiate a call",
+        "line": 1,
+        "column": 20846
+      },
+      {
+        "operation": "get website context",
+        "line": 1,
+        "column": 23599
+      },
+      {
+        "operation": "read demo settings",
+        "line": 1,
+        "column": 46883
+      }
+    ]
+  }
+}
